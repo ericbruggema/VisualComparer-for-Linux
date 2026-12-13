@@ -13,7 +13,7 @@ Free, without limits, ads or accounts. Everything runs on your own computer: no 
 
 | | |
 |---|---|
-| **Latest version** | 1.1.0 (first Linux release) |
+| **Latest version** | 1.1.1 |
 | **Platform** | 64-bit Linux with a graphical desktop (X11 or XWayland): x86_64 and arm64. .NET is included |
 | **Needs** | `ffmpeg` from your distribution (`sudo apt install ffmpeg`, `sudo dnf install ffmpeg`, `sudo pacman -S ffmpeg`) |
 | **Download** | [Releases](https://github.com/ericbruggema/VisualComparer-for-Linux/releases/latest): `.deb`, AppImage or `.tar.gz` |
@@ -73,9 +73,9 @@ The program works the same as on Windows, so the **[Windows guides](https://gith
 * **Graphics card**: NVIDIA CUDA decoding works when your ffmpeg supports it. GPU alignment (DirectX 12) is Windows-only; on Linux the processor does that part, with the same result.
 * **Notifications** use `notify-send` (package `libnotify-bin`); "Show in folder" opens your file manager.
 
-## Status of this first Linux release
+## Status of the Linux version
 
-1.1.0 is the first Linux release. It was tested on Ubuntu 26.04 (x86_64), including installing and removing the `.deb`, the AppImage and the `.tar.gz`; the arm64 builds were tested under emulation. It has not yet been used much on other distributions and desktops, so problems with drag and drop, file dialogs or notifications on your desktop are welcome as [issues](https://github.com/ericbruggema/VisualComparer-for-Linux/issues).
+The packages are tested on Debian 12, Ubuntu 22.04, 24.04 and 26.04, Fedora 44, openSUSE Tumbleweed and Arch Linux (x86_64), including installing and removing the `.deb`; the arm64 builds were tested under emulation. The Linux version is new and has not yet been used much on real desktops, so problems with drag and drop, file dialogs or notifications on your desktop are welcome as [issues](https://github.com/ericbruggema/VisualComparer-for-Linux/issues).
 
 ## Free, without limits
 

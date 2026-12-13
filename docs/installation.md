@@ -11,7 +11,7 @@ VisualComparer for Linux comes in three forms. All of them include .NET, so you 
 ## Debian, Ubuntu and related (`.deb`)
 
 ```
-sudo apt install ./visualcomparer_1.1.0_amd64.deb
+sudo apt install ./visualcomparer_1.1.1_amd64.deb
 ```
 
 Use `apt install ./file.deb` (with `./`) rather than `dpkg -i`: apt also installs what the program needs, such as `ffmpeg`.
@@ -22,14 +22,14 @@ Recommended (installed automatically when your system installs recommended packa
 ## AppImage (any distribution, x86_64)
 
 ```
-chmod +x VisualComparer-for-Linux-1.1.0-x86_64.AppImage
-./VisualComparer-for-Linux-1.1.0-x86_64.AppImage
+chmod +x VisualComparer-for-Linux-1.1.1-x86_64.AppImage
+./VisualComparer-for-Linux-1.1.1-x86_64.AppImage
 ```
 
 AppImages need FUSE 2. If it does not start, install it (`sudo apt install libfuse2`, `sudo dnf install fuse-libs`, `sudo pacman -S fuse2`), or start it without FUSE:
 
 ```
-APPIMAGE_EXTRACT_AND_RUN=1 ./VisualComparer-for-Linux-1.1.0-x86_64.AppImage
+APPIMAGE_EXTRACT_AND_RUN=1 ./VisualComparer-for-Linux-1.1.1-x86_64.AppImage
 ```
 
 Install `ffmpeg` with your package manager. For a menu entry, use a tool such as *Gear Lever* or *AppImageLauncher*.
@@ -37,8 +37,8 @@ Install `ffmpeg` with your package manager. For a menu entry, use a tool such as
 ## Portable (`.tar.gz`, any distribution)
 
 ```
-tar -xzf VisualComparer-for-Linux-1.1.0-linux-x64.tar.gz
-cd VisualComparer-for-Linux-1.1.0
+tar -xzf VisualComparer-for-Linux-1.1.1-linux-x64.tar.gz
+cd VisualComparer-for-Linux-1.1.1
 ./VisualComparer
 ```
 
